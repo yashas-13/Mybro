@@ -1,0 +1,6 @@
+{
+  "name": "Pi Browser Agent",
+  "description": "An AI-powered web browser agent inspired by Pi and Comet, acting as an empathetic, intelligent browsing companion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
